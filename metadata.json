@@ -1,0 +1,6 @@
+{
+  "name": "거북목 지킴이",
+  "description": "스마트폰 기울기 센서로 실시간 고개 숙임 각도를 감지하고 거북목을 예방하는 헬스케어 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
